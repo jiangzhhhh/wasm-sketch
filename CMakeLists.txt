@@ -1,5 +1,5 @@
-project(wasm)
 cmake_minimum_required(VERSION 3.20)
+project(wasm)
 
 
 # 将add.c编译为wasm模块，并输出到build/add.wasm(编译为模块)
