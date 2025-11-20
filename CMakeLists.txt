@@ -9,3 +9,10 @@ add_custom_target(add_wasm ALL
     COMMAND wasm-objdump -d build/add.wasm > build/add.wat
     WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
 )
+
+add_executable(run-wasm wasm.c)
+
+add_custom_target(run-test ALL
+    DEPENDS run-wasm
+    COMMAND $<TARGET_FILE:run-wasm>
+)
